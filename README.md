@@ -45,4 +45,6 @@ Licence
 
 MIT
 
-next 1.14 téléverser une image
+next 1.21 accéssibilité
+faire en sorte de mettre a jours le read me grace a l'ia
+vérifier l'accesibiliter et les mention légal grace a l'ia selon les obligations européen

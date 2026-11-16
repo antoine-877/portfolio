@@ -4,6 +4,21 @@
 
 @plugin '@tailwindcss/typography';
 
+/* ==========================================
+   DIRECTION ARTISTIQUE - JETONS PERSONNALISÉS
+   ========================================== */
+
+@theme {
+    /* Couleur principale du portfolio.
+       Génère notamment : bg-brand, text-brand,
+       border-brand et hover:text-brand. */
+    --color-brand: oklch(0.55 0.2 265);
+
+    /* Police utilisée pour les titres.
+       Génère la classe Tailwind : font-display. */
+    --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 

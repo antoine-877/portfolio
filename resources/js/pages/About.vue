@@ -3,13 +3,22 @@ import { Head } from "@inertiajs/vue3";
 </script>
 
 <template>
-    <Head title="À propos" />
-    <main class="about-page">
+    <Head title="À propos">
+        <meta
+            head-key="description"
+            name="description"
+            content="Découvrez le parcours et les compétences d'Antoine Mertens."
+        />
+    </Head>
+
+    <article class="prose max-w-none py-8 dark:prose-invert">
         <!-- Présentation -->
         <section id="presentation" aria-labelledby="presentation-title">
             <header>
-                <h1 id="presentation-title">À propos de moi</h1>
-                <h2>Bonjour, moi c'est Antoine !</h2>
+                <h1 id="presentation-title" class="font-display">
+                    À propos de moi
+                </h1>
+                <h2 class="font-display">Bonjour, moi c'est Antoine !</h2>
             </header>
 
             <p>
@@ -35,7 +44,7 @@ import { Head } from "@inertiajs/vue3";
 
         <!-- Parcours -->
         <section id="parcours" aria-labelledby="parcours-title">
-            <h2 id="parcours-title">Mon parcours</h2>
+            <h2 id="parcours-title" class="font-display">Mon parcours</h2>
 
             <p>
                 Après mes études secondaires à l'Athénée Royal de Jodoigne, où
@@ -43,26 +52,26 @@ import { Head } from "@inertiajs/vue3";
                 décidé d'explorer le domaine du numérique.
             </p>
 
-            <article>
-                <h3>SJB Formation – Wavre</h3>
+            <section>
+                <h3 class="font-display">SJB Formation – Wavre</h3>
                 <p>
                     J'ai suivi une formation d'un an consacrée à la découverte
                     des métiers du web, notamment le développement et le design.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>IFOSUP – Wavre</h3>
+            <section>
+                <h3 class="font-display">IFOSUP – Wavre</h3>
                 <p>
                     Je poursuis actuellement mon apprentissage en développement
                     web, avec une approche principalement axée sur la
                     programmation, tout en découvrant les aspects visuels du
                     web.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Mon expérience en entreprise</h3>
+            <section>
+                <h3 class="font-display">Mon expérience en entreprise</h3>
                 <p>
                     J'ai également effectué un stage de trois mois durant lequel
                     j'ai réalisé un site web pour un client. À cette époque, mes
@@ -77,20 +86,20 @@ import { Head } from "@inertiajs/vue3";
                     réalités d'un projet web et de mettre en pratique mes
                     premières connaissances.
                 </p>
-            </article>
+            </section>
         </section>
 
         <!-- Compétences -->
         <section id="competences" aria-labelledby="competences-title">
-            <h2 id="competences-title">Mes compétences</h2>
+            <h2 id="competences-title" class="font-display">Mes compétences</h2>
 
             <p>
                 Au cours de ma formation, j'ai pu découvrir et pratiquer
                 plusieurs technologies :
             </p>
 
-            <article>
-                <h3>Langages de programmation</h3>
+            <section>
+                <h3 class="font-display">Langages de programmation</h3>
                 <ul>
                     <li>HTML</li>
                     <li>CSS</li>
@@ -98,86 +107,86 @@ import { Head } from "@inertiajs/vue3";
                     <li>JavaScript</li>
                     <li>SQL</li>
                 </ul>
-            </article>
+            </section>
 
-            <article>
-                <h3>Frameworks</h3>
+            <section>
+                <h3 class="font-display">Frameworks</h3>
                 <ul>
                     <li>Laravel</li>
                     <li>Vue.js</li>
                 </ul>
-            </article>
+            </section>
 
-            <article>
-                <h3>Outils</h3>
+            <section>
+                <h3 class="font-display">Outils</h3>
                 <ul>
                     <li>GitHub</li>
                     <li>Visual Studio Code</li>
                     <li>Figma</li>
                     <li>MySQL</li>
                 </ul>
-            </article>
+            </section>
 
-            <article>
-                <h3>Assistants IA</h3>
+            <section>
+                <h3 class="font-display">Assistants IA</h3>
                 <ul>
                     <li>ChatGPT</li>
                     <li>Claude</li>
                     <li>GitHub Copilot</li>
                 </ul>
-            </article>
+            </section>
 
             <p>
                 Je continue à développer mes compétences et à découvrir de
-                nouvelles technologies au fil de mes project.
+                nouvelles technologies au fil de mes projets.
             </p>
         </section>
 
-        <!-- project -->
+        <!-- Projets -->
         <section id="project" aria-labelledby="project-title">
-            <h2 id="project-title">Mes project</h2>
+            <h2 id="project-title" class="font-display">Mes projets</h2>
 
             <p>
-                J'ai déjà eu l'occasion de travailler sur différents project,
+                J'ai déjà eu l'occasion de travailler sur différents projets,
                 principalement dans le cadre de ma formation.
             </p>
 
-            <article>
-                <h3>Site de restaurant</h3>
+            <section>
+                <h3 class="font-display">Site de restaurant</h3>
                 <p>
                     Création d'un site web pour un restaurant fictif, réalisé en
                     collaboration avec deux autres étudiants.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Site WordPress</h3>
+            <section>
+                <h3 class="font-display">Site WordPress</h3>
                 <p>
                     Réalisation d'un site WordPress dans le cadre d'un exercice
                     avec un client.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Jeux en JavaScript</h3>
+            <section>
+                <h3 class="font-display">Jeux en JavaScript</h3>
                 <p>
                     Développement de plusieurs petits jeux : Memory, Snake et
                     Morpion.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Jeu en Laravel</h3>
+            <section>
+                <h3 class="font-display">Jeu en Laravel</h3>
                 <p>
                     Création d'un petit jeu au tour par tour, jouable
                     directement dans la console.
                 </p>
-            </article>
+            </section>
         </section>
 
         <!-- Personnalité et loisirs -->
         <section id="personnalite" aria-labelledby="personnalite-title">
-            <h2 id="personnalite-title">
+            <h2 id="personnalite-title" class="font-display">
                 Ma personnalité et mes centres d'intérêt
             </h2>
 
@@ -187,43 +196,43 @@ import { Head } from "@inertiajs/vue3";
                 fonctionnent, découvrir de nouveaux sujets et relever des défis.
             </p>
 
-            <article>
-                <h3>Musique</h3>
+            <section>
+                <h3 class="font-display">Musique</h3>
                 <p>
                     J'écoute des styles très différents, allant d'Evanescence à
                     BTS, en passant par Beethoven et Johnny Hallyday.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Mangas et animes</h3>
+            <section>
+                <h3 class="font-display">Mangas et animes</h3>
                 <p>
                     J'apprécie particulièrement des univers comme One Piece et
                     Bleach.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Jeux vidéo</h3>
+            <section>
+                <h3 class="font-display">Jeux vidéo</h3>
                 <p>
                     J'aime découvrir différents genres de jeux, notamment Clair
                     Obscur, Persona 5 et League of Legends.
                 </p>
-            </article>
+            </section>
 
-            <article>
-                <h3>Histoire</h3>
+            <section>
+                <h3 class="font-display">Histoire</h3>
                 <p>
                     Je m'intéresse particulièrement à la mythologie, aux outils,
                     aux systèmes de défense, aux armes et aux grandes
                     inventions.
                 </p>
-            </article>
+            </section>
         </section>
 
         <!-- Objectifs -->
         <section id="objectifs" aria-labelledby="objectifs-title">
-            <h2 id="objectifs-title">Mes objectifs</h2>
+            <h2 id="objectifs-title" class="font-display">Mes objectifs</h2>
 
             <p>
                 Mon objectif actuel est de consolider mes connaissances et de me
@@ -254,7 +263,9 @@ import { Head } from "@inertiajs/vue3";
 
         <!-- Recherche de stage -->
         <section id="stage" aria-labelledby="stage-title">
-            <h2 id="stage-title">À la recherche d'un stage !</h2>
+            <h2 id="stage-title" class="font-display">
+                À la recherche d'un stage !
+            </h2>
 
             <p>
                 Je suis actuellement à la recherche d'un stage d'une durée
@@ -300,5 +311,5 @@ import { Head } from "@inertiajs/vue3";
                 <a href="mailto:mertensantoine07@gmail.com"> Me contacter </a>
             </footer>
         </section>
-    </main>
+    </article>
 </template>
